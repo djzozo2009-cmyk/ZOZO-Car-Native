@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "ZOZO Car",
+    "slug": "zozo-car-native",
+    "version": "1.0.0",
+    "scheme": "carplaydash",
+    "orientation": "landscape",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "bundleIdentifier": "hu.zozo.carplaydash",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "A GPS térkép és sebességmérő használatához.",
+        "NSContactsUsageDescription": "A telefonos névjegyek megjelenítéséhez.",
+        "NSCalendarsUsageDescription": "A naptár eseményeinek megjelenítéséhez.",
+        "NSCalendarsFullAccessUsageDescription": "A naptár eseményeinek megjelenítéséhez.",
+        "LSApplicationQueriesSchemes": [
+          "spotify",
+          "tel"
+        ],
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-web-browser"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "e671b2a7-a020-4c42-818f-76effc6ccdce"
+      }
+    }
+  }
+}
